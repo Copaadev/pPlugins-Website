@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pPlugins | Manutenção</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#050510;
+    overflow:hidden;
+    color:white;
+}
+
+.bg{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top left,#c4002e33,transparent 30%),
+    radial-gradient(circle at bottom right,#0066ff33,transparent 30%),
+    #050510;
+    z-index:-2;
+}
+
+.glow{
+    position:absolute;
+    width:400px;
+    height:400px;
+    border-radius:50%;
+    filter:blur(120px);
+    animation:float 8s ease-in-out infinite;
+}
+
+.red{
+    background:#300000;
+    top:-150px;
+    left:-100px;
+}
+
+.blue{
+    background:#980505;
+    bottom:-150px;
+    right:-145px;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-30px);
+    }
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    padding:50px;
+    text-align:center;
+
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:30px;
+
+    box-shadow:
+    0 0 40px rgba(255,0,60,.15),
+    0 0 80px rgba(0,102,255,.12);
+
+    animation:fadeUp 1s ease;
+}
+
+.logo{
+    font-size:3rem;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.logo span{
+    color:#ff003c;
+}
+
+h1{
+    font-size:4rem;
+    text-transform:uppercase;
+    letter-spacing:4px;
+    margin-bottom:20px;
+}
+
+.gradient{
+    background:linear-gradient(90deg,#670000,#002863);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+p{
+    color:#bdbdbd;
+    font-size:1.2rem;
+    line-height:1.8;
+    max-width:700px;
+    margin:auto;
+}
+
+.loader{
+    width:90px;
+    height:90px;
+    margin:40px auto;
+
+    border-radius:50%;
+    border:5px solid rgba(255,255,255,.1);
+    border-top:5px solid #ff003c;
+
+    animation:spin 1.2s linear infinite;
+}
+
+.status{
+    display:inline-block;
+    margin-top:10px;
+    padding:12px 25px;
+
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:999px;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 35px;
+
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#480000,#0066ff);
+
+    box-shadow:
+    0 0 15px rgba(255,0,60,.4),
+    0 0 25px rgba(0,102,255,.3);
+
+    transition:.3s;
+}
+
+.back-btn:hover{
+    transform:translateY(-4px) scale(1.05);
+
+    box-shadow:
+    0 0 25px rgba(112, 0, 0, 0.7),
+    0 0 45px rgba(0,102,255,.6);
+}
+
+.footer{
+    margin-top:30px;
+    color:#777;
+    font-size:.9rem;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:35px 25px;
+    }
+
+    .logo{
+        font-size:2rem;
+    }
+
+    h1{
+        font-size:2.5rem;
+    }
+
+    p{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="glow red"></div>
+<div class="glow blue"></div>
+
+<div class="container">
+
+    <div class="logo">
+        <span>p</span>Plugins
+    </div>
+
+    <h1 class="gradient">Manutenção</h1>
+
+    <p>
+        Estamos realizando melhorias para oferecer uma experiência ainda melhor.
+        Em breve o site estará novamente disponível com novidades, correções e novos recursos.
+    </p>
+
+    <div class="loader"></div>
+
+    <div class="status">
+        🚧 Site temporariamente indisponível
+    </div>
+
+    <br>
+
+    <a href="index.html" class="back-btn">
+          Voltar ao Início
+    </a>
+
+    <div class="footer">
+        © 2026 pPlugins - Todos os direitos reservados.
+    </div>
+
+</div>
+
+</body>
+</html>
